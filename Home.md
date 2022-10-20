@@ -22,7 +22,7 @@
  - [Reload-MemCache](Core-Remote-Commands#Reload-MemCache)
  - Test
 
-## uSync.Commands
+## [uSync.Commands](uSync.Commands)
 
  - uSync-Import
  - uSync-Export
