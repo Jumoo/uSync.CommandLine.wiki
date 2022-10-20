@@ -1,12 +1,13 @@
+# Info Command 
 Returns information about the Umbraco installation 
 
-#Usage 
+## Usage 
 
 ```
 uSync run info -s https://my-server.com/umbraco -user user@jumoo.co.uk -pass somepassword 
 ```
 
-#Returns 
+## Returns 
 
 ```
 {
