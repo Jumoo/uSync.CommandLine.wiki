@@ -1,5 +1,3 @@
-# Command Basics 
-
 The uSync Command has some basic things that are the same regardless of the commands you use 
 
 ## Remote commands 
