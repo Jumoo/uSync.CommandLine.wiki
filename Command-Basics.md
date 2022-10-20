@@ -1,5 +1,15 @@
 The uSync Command has some basic things that are the same regardless of the commands you use 
 
+## Command line 
+
+uSync commands all follow the same pattern
+
+```
+uSync [command] [options]
+```
+
+running `uSync -h` will get you a list of available commands. 
+
 ## Remote commands 
 commands that connect to a remote server always need a way to authenticate with that server. 
 
