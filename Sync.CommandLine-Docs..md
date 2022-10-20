@@ -9,6 +9,10 @@
 # Commands 
 
   - [Command Basics](Command-Basics) 
+  - [list](List)
+  - [run](Run)
+  - [ping](Ping)
+  - [key-gen](Key-gen)
  
 ## Core Commands
  
