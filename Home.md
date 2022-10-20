@@ -17,10 +17,10 @@
 ## [Core Remote Commands](Core-Remote-Commands)
 
  - [Info](Core-Remote-Commands#Info)
- - [Rebuild-DbCache](Rebuild-DbCache)
- - [Rebuild-Index](Rebuild-Index)
- - [Reload-MemCache](Reload-MemCache)
- - [Test](Reload-MemCache)
+ - [Rebuild-DbCache](Core-Remote-Commands#Rebuild-DbCache)
+ - [Rebuild-Index](Core-Remote-Commands#Rebuild-Index)
+ - [Reload-MemCache](Core-Remote-Commands#Reload-MemCache)
+ - Test
 
 ## uSync.Commands
 
