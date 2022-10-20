@@ -9,7 +9,7 @@
 
 # Commands 
 
-  - Command Basics 
+  - [Command Basics](Command-Basics) 
  
 ## Core Commands
  
