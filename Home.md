@@ -14,9 +14,9 @@
   - [ping](Ping)
   - [key-gen](Key-gen)
 
-## Core Remote Commands
+## [Core Remote Commands](Core-Remote-Commands)
 
- - [Info](Info)
+ - [Info](Core-Remote-Commands#Info)
  - [Rebuild-DbCache](Rebuild-DbCache)
  - [Rebuild-Index](Rebuild-Index)
  - [Reload-MemCache](Reload-MemCache)
