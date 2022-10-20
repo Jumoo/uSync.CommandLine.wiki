@@ -14,14 +14,13 @@
   - [ping](Ping)
   - [key-gen](Key-gen)
 
-## Core Commands
+## Core Remote Commands
 
- - Ping
- - Info
- - Rebuild-DbCache
- - Rebuild-Index
- - Reload-MemCache
- - Test
+ - [Info](Info)
+ - [Rebuild-DbCache](Rebuild-DbCache)
+ - [Rebuild-Index](Rebuild-Index)
+ - [Reload-MemCache](Reload-MemCache)
+ - [Test](Reload-MemCache)
 
 ## uSync.Commands
 
